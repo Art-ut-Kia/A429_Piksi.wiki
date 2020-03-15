@@ -1,5 +1,3 @@
-# Piksi Multi with ARINC 429 interface
-
 ## Architecture
 Main components included in an A429_piksi:
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/A429_Piksi/master/wiki%20illustrations/A429%20Piksi%20components.png">
