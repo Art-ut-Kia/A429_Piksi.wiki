@@ -1,3 +1,5 @@
+
+***
 The interconnection between the Arduino and the Piksi module requires at least the four following wires:
 - the power supply (+5V/GND); and
 - the UART (RX/TX).
@@ -8,14 +10,24 @@ The following diagram shows the detailed interconnexion between the 2x4 pin 2.54
 
 The various components are installed on a perfboard along the ribbon cable. This circuit is isolated with a piece of heat shrink tube.
 
+<p align="center">
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/A429_Piksi/master/wiki%20illustrations/interconn_sch.png" width="800">
+</p>
 
 
+<p align="center">
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/A429_Piksi/master/wiki%20illustrations/interconn_cable.png" width="800">
+</p>
 
 
+How the open box looks like:
+
+<p align="center">
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/A429_Piksi/master/wiki%20illustrations/interconn_global.png" width="800">
+</p>
 
 
+The Arduino Uno clone schematics:
+<p align="center">
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/A429_Piksi/master/wiki%20illustrations/arduino_uno_ch340_schematic.png" width="800">
-
+</p>
