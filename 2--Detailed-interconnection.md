@@ -8,7 +8,7 @@ The problem is that the NAV429 shield occupies all the Arduino headers, so that 
 
 The following diagram shows the detailed interconnexion between the 2x4 pin 2.54mm female header (Arduino side) and the 2mm 2x10 pin female header (Piksi side). One shall notice that Piksi signals are 3V3 logic while Arduino's are 5V. Swift Navigation states that their inputs are not 5V-tolerant. Hence resistor dividers (2k2/3k3) are installed on Arduino=>Piksi direction signals. For signals in the other direction, there is no issue and the connection are direct. Another issue raises with the Arduino RX signal that is also driven from USB (via the CH340). A direct connection to the Piksi would inhibit firmware downloading. This is solved by a diode (a Schottky one is to be preferred) and a resistor. This transforms the Piksi TX output into the equivalent of an open-drain output.
 
-The various components are installed on a perfboard along the ribbon cable. This circuit is isolated with a piece of heat shrink tube.
+The various components are installed on a perfboard circuit placed along the ribbon cable. This circuit is isolated with a piece of heat shrink tube.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/A429_Piksi/master/wiki%20illustrations/interconn_sch.png" width="800">
@@ -33,7 +33,7 @@ How the open box looks like:
 </p>
 
 
-The Arduino Uno clone schematics:
+The Arduino Uno clone schematic:
 <p align="center">
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/A429_Piksi/master/wiki%20illustrations/arduino_uno_ch340_schematic.png" width="800">
 </p>
