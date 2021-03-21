@@ -20,6 +20,12 @@ The various components are installed on a perfboard along the ribbon cable. This
 </p>
 
 
+Solving the issue of parralel connection of two TX signals on the same RX port:
+<p align="center">
+<img src="https://raw.githubusercontent.com/Art-ut-Kia/A429_Piksi/master/wiki%20illustrations/Piksi-arduino_connection_principle.png" width="300">
+</p>
+
+
 How the open box looks like:
 
 <p align="center">
